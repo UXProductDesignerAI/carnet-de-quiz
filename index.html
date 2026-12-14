@@ -18,18 +18,67 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
+  <!-- Écran 1 : contrôle à venir -->
+  <main id="accueil" hidden>
     <header>
       <p class="surtitre">Contrôle à venir</p>
-      <h1>Pythagore et sa réciproque</h1>
+      <h1 tabindex="-1">Pythagore et sa réciproque</h1>
+      <p class="infos">Mathématiques · vendredi 18 décembre</p>
     </header>
 
-    <div class="actions">
-      <p class="compteur" aria-live="polite">Appuis : <span id="compteur">0</span></p>
-      <button type="button" id="entrainer">S'entraîner</button>
-    </div>
+    <p class="lecon" aria-disabled="true">Leçon <span>bientôt</span></p>
+    <button type="button" class="principal" id="entrainer">S'entraîner</button>
+
+    <p id="dernier" hidden></p>
+    <p id="premier" class="badge" hidden><span aria-hidden="true">🎯</span> Badge « Premier quiz »</p>
+
+    <section aria-labelledby="titre-pieges">
+      <h2 id="titre-pieges">Les 5 pièges</h2>
+      <ul id="pieges" class="cartes"></ul>
+    </section>
   </main>
 
-  <script src="app.js"></script>
+  <!-- Écran 2 : quiz -->
+  <main id="quiz" hidden>
+    <div class="barre">
+      <p id="repere"></p>
+      <button type="button" class="discret" id="fermer-quiz">Fermer</button>
+    </div>
+
+    <form id="formulaire">
+      <h1 id="enonce" tabindex="-1"></h1>
+      <div id="figure" class="figure"></div>
+      <fieldset id="reponses" aria-labelledby="enonce"></fieldset>
+      <div id="correction" role="status"></div>
+      <button type="submit" class="principal" id="avancer">Valider</button>
+    </form>
+  </main>
+
+  <!-- Écran 3 : résultat -->
+  <main id="resultat" hidden>
+    <div class="barre">
+      <p class="surtitre">Résultat</p>
+      <button type="button" class="discret" id="fermer-resultat">Fermer</button>
+    </div>
+    <h1 id="score" tabindex="-1"></h1>
+    <ul id="bilan" class="cartes"></ul>
+  </main>
+
+  <dialog id="revoir" aria-labelledby="revoir-titre">
+    <h2 id="revoir-titre">Revoir la question</h2>
+    <p id="revoir-enonce"></p>
+    <div id="revoir-figure" class="figure"></div>
+    <dl>
+      <dt>Ta réponse</dt>
+      <dd id="revoir-choix"></dd>
+      <dt>La bonne réponse</dt>
+      <dd id="revoir-bonne"></dd>
+    </dl>
+    <p id="revoir-explication"></p>
+    <form method="dialog"><button class="principal">Fermer</button></form>
+  </dialog>
+
+  <noscript><p>Ce quiz a besoin de JavaScript.</p></noscript>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
