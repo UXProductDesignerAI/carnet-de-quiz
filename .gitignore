@@ -1,0 +1,7 @@
+# Reste sur le Mac, ne va pas dans le dépôt public
+SPEC.md
+carnet-de-quiz-brainstorm.md
+.claude/
+
+# Fichiers cachés du Mac
+.DS_Store
