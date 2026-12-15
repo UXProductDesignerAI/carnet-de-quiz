@@ -10,6 +10,8 @@
 html {
   color-scheme: light;
   background: #f4f5fb;
+  /* Un élément atteint au clavier ne doit pas se cacher sous la barre du haut. */
+  scroll-padding-top: 88px;
 }
 
 body {
@@ -166,11 +168,26 @@ input:focus-visible {
   outline-offset: 3px;
 }
 
+/* La barre du quiz et du résultat reste collée en haut, « Fermer » compris.
+   Elle prend la place de la marge du haut (encoche comprise) et déborde sur
+   les marges des côtés pour que son fond couvre toute la largeur. */
+#quiz,
+#resultat {
+  padding-top: 0;
+}
+
 .barre {
+  position: sticky;
+  top: 0;
+  z-index: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
+  margin-inline: calc(-20px - env(safe-area-inset-left)) calc(-20px - env(safe-area-inset-right));
+  padding: calc(12px + env(safe-area-inset-top)) calc(20px + env(safe-area-inset-right)) 12px calc(20px + env(safe-area-inset-left));
+  background: #f4f5fb;
+  border-bottom: 1px solid #d9dae6;
 }
 
 .barre p {
