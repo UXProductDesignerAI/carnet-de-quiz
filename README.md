@@ -15,12 +15,12 @@ Rien à installer, elle s'ouvre dans le navigateur, sur ordinateur comme sur té
 ## Comment ça marche
 
 Trois écrans : le contrôle à venir, le quiz, puis le résultat.
-
-<img width="563" height="1218" alt="IMG_4931" src="https://github.com/user-attachments/assets/1e8a970f-2c9e-4f0e-aa63-131efdd2988e" />
-<img width="563" height="1218" alt="IMG_4928" src="https://github.com/user-attachments/assets/b5ef0e24-9d6f-4962-a4c2-b6a6ee734c74" />
-<img width="563" height="1218" alt="IMG_4929" src="https://github.com/user-attachments/assets/7aa9fefb-5b79-4019-8306-125f53c9f380" />
-<img width="563" height="1218" alt="IMG_4930" src="https://github.com/user-attachments/assets/5ba8f804-1950-46af-aa92-b23f9d87a750" />
-<img width="563" height="1218" alt="IMG_4931" src="https://github.com/user-attachments/assets/3ddb98aa-9820-4bca-9ca2-345b93f6e280" />
+Le contrôle à venir
+<img width="563" height="1218" alt="IMG_4926" src="https://github.com/user-attachments/assets/f72b510c-fab4-42a9-90bd-589a76502f67" />
+Le quiz avec erreur et correction à la validation du collégien
+<img width="563" height="1218" alt="IMG_4928" src="https://github.com/user-attachments/assets/faf8177d-a2a7-446d-8b43-ea761bc1a7d8" />
+Le résultat après le quizz
+<img width="563" height="1218" alt="IMG_4930" src="https://github.com/user-attachments/assets/6b8408cf-5872-492b-b53e-66b6d0a96ec7" />
 
 
 ## Contenu actuel
