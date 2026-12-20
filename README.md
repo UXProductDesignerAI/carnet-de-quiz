@@ -17,6 +17,10 @@ Rien à installer, elle s'ouvre dans le navigateur, sur ordinateur comme sur té
 Trois écrans : le contrôle à venir, le quiz, puis le résultat.
 
 <img width="563" height="1218" alt="IMG_4931" src="https://github.com/user-attachments/assets/1e8a970f-2c9e-4f0e-aa63-131efdd2988e" />
+<img width="563" height="1218" alt="IMG_4928" src="https://github.com/user-attachments/assets/b5ef0e24-9d6f-4962-a4c2-b6a6ee734c74" />
+<img width="563" height="1218" alt="IMG_4929" src="https://github.com/user-attachments/assets/7aa9fefb-5b79-4019-8306-125f53c9f380" />
+<img width="563" height="1218" alt="IMG_4930" src="https://github.com/user-attachments/assets/5ba8f804-1950-46af-aa92-b23f9d87a750" />
+<img width="563" height="1218" alt="IMG_4931" src="https://github.com/user-attachments/assets/3ddb98aa-9820-4bca-9ca2-345b93f6e280" />
 
 
 ## Contenu actuel
